@@ -89,7 +89,7 @@ The following dependencies must first be installed and configured before proceed
 
 ## canu Sample Usage
 
-1. Process the dataset.  
+1. Process the dataset. `pacbio.fastq`'s directory path may need to be specified, if **canu** is called from another directory.   
    ```
    canu \
     -p ecoli -d ecoli-pacbio \
