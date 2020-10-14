@@ -106,7 +106,7 @@ The following dependencies must first be installed and configured before proceed
    ```
    > **INFO:** if canu is not yet globally available, use its full installation path instead:  
    ```
-   canu-2.1/bin/canu \
+   /home/adminuser/canu-2.1/bin/canu \
     -p ecoli -d ecoli-pacbio \
     genomeSize=4.8m \
     -pacbio-raw pacbio.fastq
