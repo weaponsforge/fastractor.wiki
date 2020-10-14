@@ -82,7 +82,9 @@ The following dependencies must first be installed and configured before proceed
 
 ## Download a Dataset
 
-1. Download a sample dataset to test with canu.  
+1. Navigate back to `/home`.  
+`cd ~/`
+2. Download a sample dataset to test with canu.  
 `curl -L -o pacbio.fastq http://gembox.cbcb.umd.edu/mhap/raw/ecoli_p6_25x.filtered.fastq` (233 MB)
 
 ## canu Sample Usage
