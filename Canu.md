@@ -68,7 +68,7 @@ The following dependencies must first be installed and configured before proceed
 
 1. Download the the canu 2.1 binary release for Linux.  
 `wget https://github.com/marbl/canu/releases/download/v2.1/canu-2.1.Linux-amd64.tar.xz`
-2. Install from the binary distribution.  
+2. Install from the binary distribution. The following command will install canu on `/home/adminuser/canu-2.1/bin`  
 `tar -xJf canu-2.1.Linux-amd64.tar.xz`
 3. Verify that the canu installation file `canu-2.1/bin/canu` is present. If there is no `canu-2.1/bin/` directory or the `canu-2.1/bin/canu` file is missing, retrace the previous installation steps first for errors before proceeding to #4.
 4. Permanently add canu's bin directory to the `PATH` environment variable to make **canu** available globally from the command line.  
