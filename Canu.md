@@ -31,7 +31,7 @@ The following requirements and dependencies were used for this project. Other sy
 4. **canu v.2.1 (binary release) dependencies**
 	- gcc (GCC) 8.3.1 20190507 (Red Hat 8.3.1-4)
 	- perl v5.26.3
-	- java openjdk 1.8
+	- java jdk 8
 	- gnuplot 5.2
 
 
@@ -41,7 +41,7 @@ The following dependencies must first be installed and configured before proceed
 
 1. Install gcc and perl.
 	- No need to install these dependencies because Centos 8.0 already has `gcc 8.3.1` and `perl 5.26.3` installed.
-2. Install Java 8
+2. Install Java JDK 8
    - Install the openjdk version  
       ``` 
       sudo yum install -y java-1.8.0-openjdk
