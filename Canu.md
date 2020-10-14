@@ -75,8 +75,8 @@ The following dependencies must first be installed and configured before proceed
 	- Create a `canu.sh` file.  
 `sudo nano /etc/profile.d/canu.sh`
 	- Encode your canu's installation path and save.  
-		> **INFO:** Take note to use your canu's full installation directory for the PATH variable. The sample code uses canu installed in /Downloads.  
-`export PATH=$PATH:/home/adminuser/Downloads/canu-2.1/bin`
+		> **INFO:** Take note to use your canu's full installation directory for the PATH variable. The sample code uses canu installed in /home/adminuser/canu-2.1/bin.  
+`export PATH=$PATH:/home/adminuser/canu-2.1/bin`
 	- Source out the canu.sh file.  
 `source /etc/profile.d/canu.sh`
 
