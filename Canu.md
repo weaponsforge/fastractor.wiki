@@ -60,6 +60,16 @@ The following dependencies must first be installed and configured before proceed
 
    - Activate the Java environment.  
 `source /etc/profile.d/java8.sh`
+   - Verify the installed Java version: 
+```
+java -version
+
+// The above command should output something similar:
+openjdk version "1.8.0_265"
+OpenJDK Runtime Environment (build 1.8.0_265-b01)
+OpenJDK 64-bit Server VM (build 25.265-b01, mixed mode)
+
+```
 3. Install gnuplot.  
 `sudo yum install gnuplot`
 
