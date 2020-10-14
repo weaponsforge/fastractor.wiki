@@ -1,6 +1,6 @@
 ## canu notes
  
-> Notes on how to install [[canu]](https://canu.readthedocs.io/en/latest/quick-start.html) on Centos 8.
+> Notes on how to install and use [[canu]](https://canu.readthedocs.io/en/latest/quick-start.html) on Centos 8.
 
 ## Content
 
