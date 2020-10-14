@@ -89,12 +89,20 @@ The following dependencies must first be installed and configured before proceed
 
 ## canu Sample Usage
 
-1. Take note of canu's installation path.
-
-		canu-2.1/bin/canu \
-		 -p ecoli -d ecoli-pacbio \
-		 genomeSize=4.8m \
-		 -pacbio-raw canu-2.1/bin/pacbio.fastq
+1. Process the dataset.  
+   ```
+   canu \
+    -p ecoli -d ecoli-pacbio \
+    genomeSize=4.8m \
+    -pacbio-raw pacbio.fastq
+   ```
+   > **INFO:** if canu is not yet globally available, use its full installation path instead:  
+   ```
+   canu-2.1/bin/canu \
+    -p ecoli -d ecoli-pacbio \
+    genomeSize=4.8m \
+    -pacbio-raw pacbio.fastq
+   ```
 
 2. Wait for the process to finish.
 
