@@ -66,7 +66,7 @@ The following dependencies must first be installed and configured before proceed
 
 ## Install canu
 
-1. Download the the canu 2.1 binary release for Linux.  
+1. Download the the canu binary release for Linux. **canu 2.1** was used for this demo.  
 `wget https://github.com/marbl/canu/releases/download/v2.1/canu-2.1.Linux-amd64.tar.xz`
 2. Install from the binary distribution. The following command will install canu on **/home/adminuser/canu-2.1/bin**:  
 `tar -xJf canu-2.1.Linux-amd64.tar.xz`
