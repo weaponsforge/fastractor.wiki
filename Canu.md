@@ -29,10 +29,10 @@ The following requirements and dependencies were used for this project. Other sy
 	- Hard Disk: 40 GB
 	- kernel 4.18.0-147.5.1.el8\_2.x86\_64
 4. **canu v.2.1 (binary release) dependencies**
-	- gcc (GCC) 8.3.1 20190507 (Red Hat 8.3.1-4)
-	- perl v5.26.3
-	- java jdk 8
-	- gnuplot 5.2
+	- Gcc (GCC) 8.3.1 20190507 (Red Hat 8.3.1-4)
+	- Perl v5.26.3
+	- Java jdk 8
+	- Gnuplot 5.2
 
 
 ## Install the canu Dependencies
