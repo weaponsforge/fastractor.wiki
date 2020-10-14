@@ -41,7 +41,8 @@ The following requirements and dependencies were used for this project. Other sy
 
 ### System Update
 
-(Optional) The system may need to be updated to ensure the latest security and binary packages, if its not yet updated. 
+(Optional) The system may need to be updated to ensure the latest security and binary packages, if its not yet updated. The Centos OS used for this demo was already updated, and skipped this steps. 
+
 1. Check if there are available updates.  
 `sudo yum update`
 2. Update the OS kernel package.  
