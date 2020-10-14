@@ -6,6 +6,8 @@
 
 - [**Requirements**](#requirements)
 - [**Install the canu Dependencies**](#install-the-canu-dependencies)
+   - [**System Update**](#system-update)
+   - [**canu Installation](#canu-installation)
 - [**Install canu**](#install-canu)
 - [**Download a Dataset**](#download-a-dataset)
 - [**canu Sample Usage**](#canu-sample-usage)
@@ -37,13 +39,21 @@ The following requirements and dependencies were used for this project. Other sy
 
 ## Install the canu Dependencies
 
-The following dependencies must first be installed and configured before proceeding to use canu.
+### System Update
 
-> **INFO:** (Optional) The system may need to be updated to ensure the latest software versions, if its not yet updated. 
-> 1. Check if there are available updates: `sudo yum update`
-> 2. Update the OS kernel package: `sudo yum update -y kernel`
-> 3. Update all packages: `sudo yum update`
-> 4. Reboot: `sudo shutdown -r now`
+(Optional) The system may need to be updated to ensure the latest security and binary packages, if its not yet updated. 
+1. Check if there are available updates.  
+`sudo yum update`
+2. Update the OS kernel package.  
+`sudo yum update -y kernel`
+3. Update all packages.  
+`sudo yum update`
+4. Reboot.  
+`sudo shutdown -r now`
+
+### canu Installation
+
+The following dependencies must first be installed and configured before proceeding to use canu.
 
 1. Install gcc and perl.
 	- No need to install these dependencies because Centos 8.0 already has `gcc 8.3.1` and `perl 5.26.3` pre-installed.
