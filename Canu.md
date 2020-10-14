@@ -84,7 +84,7 @@ The following dependencies must first be installed and configured before proceed
       OpenJDK Runtime Environment (build 1.8.0_265-b01)
       OpenJDK 64-bit Server VM (build 25.265-b01, mixed mode)
       ```
-3. Install gnuplot. Version 5.2 patch 4 was used for this demo. 
+3. Install gnuplot. Version 5.2 patch 4 was used for this demo.  
 `sudo yum install gnuplot`
 
 
