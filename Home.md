@@ -1,5 +1,5 @@
 Welcome to the fastractor wiki!
 
-## Alternate Tools
+## Alternate Tools Installation and Usage
 
-[**Canu**](https://github.com/weaponsforge/fastractor/wiki/Canu)
+1. [**Canu**](https://github.com/weaponsforge/fastractor/wiki/Canu)
