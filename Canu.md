@@ -7,7 +7,7 @@
 - [**Requirements**](#requirements)
 - [**Install the canu Dependencies**](#install-the-canu-dependencies)
    - [**System Update**](#system-update)
-   - [**canu Installation](#canu-installation)
+   - [**canu Installation**](#canu-installation)
 - [**Install canu**](#install-canu)
 - [**Download a Dataset**](#download-a-dataset)
 - [**canu Sample Usage**](#canu-sample-usage)
