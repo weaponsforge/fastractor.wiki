@@ -31,7 +31,7 @@ The following requirements and dependencies were used for this project. Other sy
 4. **canu v.2.1 (binary release) dependencies**
 	- gcc (GCC) 8.3.1 20190507 (Red Hat 8.3.1-4)
 	- perl v5.26.3
-	- java openjdk 8
+	- java openjdk 1.8
 	- gnuplot 5.2 (optional, not installed)
 
 
