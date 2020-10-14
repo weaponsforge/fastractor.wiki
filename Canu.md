@@ -43,11 +43,11 @@ The following dependencies must first be installed and configured before proceed
 	- No need to install these dependencies because Centos 8.0 already has `gcc 8.3.1` and `perl 5.26.3` installed.
 2. Install Java 8
    - Install the openjdk version  
-``` 
-sudo yum install -y java-1.8.0-openjdk
-sudo yum install -y java-1.8.0-openjdk-devel
-java -version
-```
+   ``` 
+   sudo yum install -y java-1.8.0-openjdk
+   sudo yum install -y java-1.8.0-openjdk-devel
+   java -version
+   ```
 
    - Set the java environment variables  
 
