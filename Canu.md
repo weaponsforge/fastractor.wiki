@@ -74,9 +74,9 @@ The following dependencies must first be installed and configured before proceed
 4. Permanently add canu's bin directory to the `PATH` environment variable to make **canu** available globally from the command line.  
 	- Create a `canu.sh` file.  
 `sudo nano /etc/profile.d/canu.sh`
-	- Type the following code using your canu's installation path and save.  
+	- Encode your canu's installation path and save.  
+		> **INFO:** Take note to use your canu's full installation directory for the PATH variable. The sample code uses canu installed in /Downloads.  
 `export PATH=$PATH:/home/adminuser/Downloads/canu-2.1/bin`
-		> **INFO:** Take note to use your canu's full installation directory for the PATH variable. The sample code uses canu installed in /Downloads.
 	- Source out the canu.sh file.  
 `source /etc/profile.d/canu.sh`
 
