@@ -40,7 +40,7 @@ The following requirements and dependencies were used for this project. Other sy
 The following dependencies must first be installed and configured before proceeding to use canu.
 
 1. Install gcc and perl.
-	- No need to install these dependencies because Centos 8.0 already has `gcc 8.3.1` and `perl 5.26.3` installed.
+	- No need to install these dependencies because Centos 8.0 already has `gcc 8.3.1` and `perl 5.26.3` pre-installed.
 2. Install Java JDK 8
    - Install the openjdk version  
       ``` 
