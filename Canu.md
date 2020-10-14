@@ -60,6 +60,8 @@ The following dependencies must first be installed and configured before proceed
 
    - Activate the Java environment.  
 `source /etc/profile.d/java8.sh`
+3. Install gnuplot.  
+`sudo yum install gnuplot`
 
 
 ## Install canu
@@ -75,6 +77,8 @@ The following dependencies must first be installed and configured before proceed
 	- Type the following code using your canu's installation path and save.  
 `export PATH=$PATH:/home/adminuser/Downloads/canu-2.1/bin`
 		> **INFO:** Take note to use your canu's full installation directory for the PATH variable. The sample code uses canu installed in /Downloads.
+	- Source out the canu.sh file.  
+`source /etc/profile.d/canu.sh`
 
 ## Download a Dataset
 
