@@ -7,7 +7,7 @@
 - [**Requirements**](#requirements)
 - [**Install the canu Dependencies**](#install-the-canu-dependencies)
    - [**System Update**](#system-update)
-   - [**canu Installation**](#canu-installation)
+   - [**canu Dependencies Installation**](#canu-dependencies0installation)
 - [**Install canu**](#install-canu)
 - [**Download a Dataset**](#download-a-dataset)
 - [**canu Sample Usage**](#canu-sample-usage)
@@ -52,7 +52,7 @@ The following requirements and dependencies were used for this project. Other sy
 4. Reboot.  
 `sudo shutdown -r now`
 
-### canu Installation
+### canu Dependencies Installation
 
 The following dependencies must first be installed and configured before proceeding to use canu.
 
