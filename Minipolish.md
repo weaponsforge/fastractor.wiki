@@ -91,7 +91,7 @@ The following dependencies must first be installed and configured before proceed
 3. Install **racon**.  
 	- Download racon.  
 `git clone --recursive https://github.com/lbcb-sci/racon.git racon`
-	- Racon installation steps:  
+	- Build racon without the CUDA option:  
 
 			cd racon
 			mkdir build
