@@ -31,7 +31,7 @@ The following requirements and dependencies were used for this project. Other sy
 	- kernel 4.18.0-147.5.1.el8_2.x86_64
 4. **minipolish** dependencies
 	- master branch @revision [ee6b71c](https://github.com/rrwick/Minipolish/commit/ee6b71ca5cd14d91b15ca0045637b4c15c3a4871) was used for this demo.
-	- **development tools** - the following were used to install minipolish's main dependencies (racon and minimap2)
+	- **development tools** - the following were used for minipolish's main dependencies (racon and minimap2)
 		- Gcc (GCC) 8.3.1 20190507 (Red Hat 8.3.1-4)
 		- cmake 3.11.4
 		- python 3.6.8
