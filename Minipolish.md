@@ -101,7 +101,7 @@ The following dependencies must first be installed and configured before proceed
 	- (Optional) It is highly recommended to make the racon executable globally available on your machine.  
 `sudo make install`
 4. Install **minimap2**.  
-	- Download minimap2.  
+	- Download minimap2's pre-built binary release. Version [2.17](https://github.com/lh3/minimap2/releases/tag/v2.17) was used for this demo.  
 `curl -L https://github.com/lh3/minimap2/releases/download/v2.17/minimap2-2.17_x64-linux.tar.bz2 | tar -jxvf - ./minimap2-2.17_x64-linux/minimap2`
 	- Make minimap2 globally available from the command line, if it isn't globally available yet. Use the   
 directory path where the minimap2 executable is installed locally, for example in `/home/adminuser//minimap2-2.17_x64-linux`  
