@@ -18,15 +18,15 @@ The following requirements and dependencies were used for this project. Other sy
 
 1. **Virtual Box 6.14** (for Windows OS)
 2. **Windows 10 Pro** (host OS)
-	- Version 1909 (OS Build 18363.1082)
+	- Version 2004 (OS Build 19041.572)
 	- Processor: Intel(R) Core(TM) i7-6700HQ
 	- CPU @2.60GHz 2.60 GHz
 	- GPU: NVIDIA GeForce GTX 1060, 6 GB Dedicated GPU Memory
 	- Memory: 16 GB
 	- System type: 64-bit OS, x64-based processor
 3. **CentOS Linux release 8.1.1911 (Core)** - VM (guest OS) running on VMWare Player
-	- Memory: 8 GB
-	- Processors: 4
+	- Memory: 4 GB
+	- Processors: 2
 	- Hard Disk: 40 GB
 	- kernel 4.18.0-147.5.1.el8_2.x86_64
 4. **minipolish** dependencies
