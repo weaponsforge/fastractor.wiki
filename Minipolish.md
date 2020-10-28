@@ -37,6 +37,7 @@ The following requirements and dependencies were used for this project. Other sy
 		- python 3.6.8
 			- pip3 (pip 9.0.3 from python 3.6)
 			- python3-devel
+			- edlib (this is automatically installed when installing minipolish)
 	- [**racon**](https://github.com/isovic/racon)
 		- @master revision [9119181](https://github.com/isovic/racon/commit/91191817fab5ac9f68d52d1ec8b9e193798b5824)
 		- built without the CUDA option
@@ -83,8 +84,8 @@ The following dependencies must first be installed and configured before proceed
 				sudo make install
 	- Verify the cmake installation.  
 `cmake --version`
-3. Install python 3.6. Python 3.6, pip3 and python3-devel are dependencies for **minipolish**.  
-	- No need to install python because Centos 8.0 already has python 3.6 pre-installed. However, we'll need to install **python3-devel** if its not yet already installed. 
+3. Install python 3.6. Python 3.6, pip3, python3-devel and edlib are dependencies for **minipolish**.  
+	- No need to install python because Centos 8.0 already has python 3.6 pre-installed. **Edlib** is to be automatically installed during the minipolish installation. However, we'll need to install **python3-devel** if its not yet already installed. 
 	- install python3-devel.  
 `sudo yum install python3-devel`
 3. Install **racon**.  
