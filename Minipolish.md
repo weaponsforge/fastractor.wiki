@@ -66,10 +66,10 @@ The following requirements and dependencies were used for this project. Other sy
 
 The following dependencies must first be installed and configured before proceeding to build minipolish.
 
-1. Install gcc. GCC is a dependency for **racon**.
+1. Install gcc. GCC is an installation dependency for **racon**.
 	- No need to install gcc because Centos 8.0 already has gcc 8.3.1 pre-installed. 
 	- Verify the installed gcc: `gcc --version`
-2. Install cmake. Cmake is a dependency for **racon**.
+2. Install cmake. Cmake is an installation dependency for **racon**.
 	- No need to install cmake because Centos 8.0 already has cmake 3.11 pre-installed. 
 	- If its not yet installed, proceed to install with:  
 		- download a release.  
@@ -84,7 +84,7 @@ The following dependencies must first be installed and configured before proceed
 				sudo make install
 	- Verify the cmake installation.  
 `cmake --version`
-3. Install python 3.6. Python 3.6, pip3, python3-devel and edlib are dependencies for **minipolish**.  
+3. Install python 3.6. Python 3.6, pip3, python3-devel and edlib are installation dependencies for **minipolish**.  
 	- No need to install python because Centos 8.0 already has python 3.6 pre-installed. **Edlib** is to be automatically installed during the minipolish installation. However, we'll need to install **python3-devel** if its not yet already installed. 
 	- install python3-devel.  
 `sudo yum install python3-devel`
@@ -104,10 +104,10 @@ The following dependencies must first be installed and configured before proceed
 	- Download minimap2's pre-built binary release. Version [2.17](https://github.com/lh3/minimap2/releases/tag/v2.17) was used for this demo.  
 `curl -L https://github.com/lh3/minimap2/releases/download/v2.17/minimap2-2.17_x64-linux.tar.bz2 | tar -jxvf - ./minimap2-2.17_x64-linux/minimap2`
 	- Make minimap2 globally available from the command line, if it isn't globally available yet. Use the   
-directory path where the minimap2 executable is installed locally, for example in `/home/adminuser//minimap2-2.17_x64-linux`  
+directory path where the minimap2 executable is installed locally, for example in `/home/adminuser/minimap2-2.17_x64-linux`  
 
 			cat <<EOF | sudo tee /etc/profile.d/minimap2.sh
-			export PATH=$PATH:/home/adminuser//minimap2-2.17_x64-linux
+			export PATH=$PATH:/home/adminuser/minimap2-2.17_x64-linux
 			EOF
 			source /etc/profile.d/minimap2.sh
 
