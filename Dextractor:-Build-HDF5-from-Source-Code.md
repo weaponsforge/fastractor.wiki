@@ -1,4 +1,4 @@
-> This guide aims to make dextractor use its [**hdf5**](https://www.hdfgroup.org/downloads/hdf5/source-code/) dependency built from source code.
+> This guide aims to make [**dextractor**](https://github.com/thegenemyers/DEXTRACTOR) use its [**hdf5**](https://www.hdfgroup.org/downloads/hdf5/source-code/) dependency built from source code.
 
 ## Content
 
