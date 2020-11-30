@@ -14,7 +14,7 @@ The following notes describe how to install and run [**busco**](https://busco.ez
 
 ## Busco Installation Using Docker
 
-1. Pull the busco Docker image.
+1. Pull the busco Docker image.  
 `docker pull ezlabgva/busco:v5.beta.1_cv1`
 2. Create a working directory.  
    ```
