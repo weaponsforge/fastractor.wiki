@@ -1,6 +1,6 @@
 ## Information
 
-The following notes describe how to install [**busco**](https://busco.ezlab.org/busco_userguide.html#docker-image) from its Docker image.
+The following notes describe how to install and run [**busco**](https://busco.ezlab.org/busco_userguide.html#docker-image) from its Docker image.
 
 ## Prerequisites
 
