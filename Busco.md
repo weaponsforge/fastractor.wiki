@@ -4,7 +4,7 @@ The following notes describe how to install and run [**busco**](https://busco.ez
 
 ## Prerequisites
 
-- CentOS 8
+- **CentOS 8**
    - With Docker and Docker Compose installed
    - Read on the the Docker installation set-up sections from a Docker demo project for more information.
       - [**Prerequisites**](https://github.com/weaponsforge/nodeapp#prerequisites)
