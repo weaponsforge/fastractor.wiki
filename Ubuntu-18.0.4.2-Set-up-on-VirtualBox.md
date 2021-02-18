@@ -31,7 +31,8 @@
 2. Oracle Virtual Box
    - Version 6.1.14 r140239 (Qt5.6.2
 3. Ubuntu OS ISO image
-   - ubuntu-18.04.2-desktop-amd64.iso
+   - [ubuntu-18.04.2-desktop-amd64.iso](http://mirror.pregi.net/ubuntu-releases/18.04.2/ubuntu-18.04.2-desktop-amd64.iso)
+   - [ubuntu-18.04.5-desktop-amd64.iso](https://releases.ubuntu.com/18.04/ubuntu-18.04.5-desktop-amd64.iso) **NEW!!!** 
 4. Stable internet connection
 
 
