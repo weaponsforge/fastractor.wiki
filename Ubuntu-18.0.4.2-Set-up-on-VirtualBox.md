@@ -1,17 +1,17 @@
 ## Content
 
-- Requirements
-- VirtualBox Installation and Set-up
-- Create an Ubuntu VM in VirtualBox
-- Install Ubuntu OS in the VM
-   - Launch the Ubuntu OS Installer
-   - Install Ubuntu
-- Post Installation Actions
-   - Run the Software Updater
-   - Install the latest gcc and make
-   - Install the Guest Additions CD Image
-- Connect a Shared Windows Directory
-- Install Development Tools in the Ubuntu VM
+- [Requirements](#requirements)
+- [VirtualBox Installation and Set-up](#virtualbox-installation-and-set-up)
+- [Create an Ubuntu VM in VirtualBox](#create-an-ubuntu-vm-in-virtualbox)
+- [Install Ubuntu OS in the VM](#install-ubuntu-os-in-the-vm)
+   - [Launch the Ubuntu OS Installer](#launch-the-ubuntu-os-installer)
+   - [Install Ubuntu](#install-ubuntu)
+- [Post Installation Actions](#post-installation-actions)
+   - [Run the Software Updater](#run-the-software-updater)
+   - [Install the latest gcc and make](#install-the-latest-gcc-and-make)
+   - [Install the Guest Additions CD Image](#install-the-guest-additions-cd-image)
+- [Connect a Shared Windows Directory](#connect-a-shared-windows-directory)
+- [Install Development Tools in the Ubuntu VM](#install-development-tools-in-the-ubuntu-vm)
 
 ---
 
