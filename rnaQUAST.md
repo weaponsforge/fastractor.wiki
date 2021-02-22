@@ -2,6 +2,11 @@
 
 > The following notes installs rnaQUAST on an Ubuntu 18.0.4.2 machine.
 
+## Content
+
+- [**Requirements**](#requirements)
+- [**Install the External Software Dependencies**](#install-the-external-software-dependencies)
+
 
 ## Requirements
 
@@ -11,7 +16,11 @@ The following requirements and dependencies were used for this project. Other sy
    - version 3.6
    - pip
 - BLAST
+   - version 2.11.0+-1
+   - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - BLAST section
 - GMAP
+   - version gmap-gsnap-2021-02-12
+   - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - GMAP section
 
 ## Install the External Software Dependencies
 
