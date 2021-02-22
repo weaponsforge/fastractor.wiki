@@ -65,7 +65,19 @@ The following requirements and dependencies were used for this project. Other sy
 
 ## rnaQUAST Installation
 
-1. Download the latest rnaQUAST release. Version 2.2.0 is the latest version as of this writing.
-`wget https://github.com/ablab/rnaquast/archive/v2.2.0.tar.gz`
-2. Extract the rnaquast from the archive.
+1. Download the latest rnaQUAST release. Version 2.2.0 is the latest version as of this writing.  
+`wget -O rnaquast-v2.2.0.tar.gz https://github.com/ablab/rnaquast/archive/v2.2.0.tar.gz`
+2. Extract rnaquast from the archive.  
 `tar -zxvf v2.2.0.tar.gz`
+3. Use Python version 3.6.0 for the rnaquast project.  
+```
+cd rnaquast-v2.2.0
+pyenv local 3.6.0
+```
+3. Install rnaquast's python dependencies.
+```
+pip install matplotlib
+pip install joblib
+pip install biopython // biopython is required from gffutils below
+pip install gffutils
+```
