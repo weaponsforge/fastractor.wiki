@@ -13,7 +13,11 @@
 
 The following requirements and dependencies were used for this project. Other system and software configurations are open for testing.
 
+- pyenv
+   - this tool will be used to install and manage various Python versions
+   - Python 3.6 will be used for the rnaQUAST installation, but other Python versions will also be used for other projects
 - Python
+   - installed using pyenv
    - version 3.6
    - pip
 - BLAST
@@ -69,15 +73,15 @@ The following requirements and dependencies were used for this project. Other sy
 `wget -O rnaquast-v2.2.0.tar.gz https://github.com/ablab/rnaquast/archive/v2.2.0.tar.gz`
 2. Extract rnaquast from the archive.  
 `tar -zxvf v2.2.0.tar.gz`
-3. Use Python version 3.6.0 for the rnaquast project.  
-```
-cd rnaquast-v2.2.0
-pyenv local 3.6.0
-```
-3. Install rnaquast's python dependencies.
-```
-pip install matplotlib
-pip install joblib
-pip install biopython // biopython is required from gffutils below
-pip install gffutils
-```
+3. Use Python version 3.6.0 for the rnaquast project.
+   ```
+   cd rnaquast-v2.2.0
+   pyenv local 3.6.0
+   ```
+4. Install rnaquast's python dependencies.
+   ```
+   pip install matplotlib
+   pip install joblib
+   pip install biopython // biopython is required from gffutils below
+   pip install gffutils
+   ```
