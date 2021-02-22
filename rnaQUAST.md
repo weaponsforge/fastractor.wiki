@@ -13,17 +13,20 @@
 
 The following requirements and dependencies were used for this project. Other system and software configurations are open for testing.
 
-- pyenv ([pyenv-installer](https://github.com/pyenv/pyenv-installer))
+1. Virtual Box 6.14 (for Windows OS)
+2. Ubuntu 18.04.2
+   - installed and configured on VirtualBox
+2. pyenv ([pyenv-installer](https://github.com/pyenv/pyenv-installer))
    - this tool will be used to install and manage various Python versions
    - Python 3.6 will be used for the rnaQUAST installation, but other Python versions will also be used for other projects
-- Python
+3. Python
    - installed using pyenv
    - version 3.6
    - pip
-- [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+4. [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
    - version 2.11.0+-1
    - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - BLAST section
-- [GMAP](http://research-pub.gene.com/gmap/)
+5. [GMAP](http://research-pub.gene.com/gmap/)
    - version gmap-gsnap-2021-02-12
    - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - GMAP section
 - [rnaQUAST](https://github.com/ablab/rnaquast)
