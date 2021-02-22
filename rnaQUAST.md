@@ -34,7 +34,37 @@ The following requirements and dependencies were used for this project. Other sy
 
 ## Install the External Software Dependencies
 
-1. Install **BLAST**
+1. Install **pyenv**.
+   - Install pyenv's build dependencies.  
+      ```
+      sudo apt-get install -y build-essential libssl-dev zlib1g-dev libbz2-dev \
+      libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
+      xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
+      ```
+   - Follow the instructions resulting from #2 on how to add pyenv to the systemt path variable. For example, add the ff. to the `~/.bashrc` file and save:  
+      ```
+      # Load pyenv automatically by adding
+      # the following to ~/.bashrc:
+      export PATH="/home/adminuser/.pyenv/bin:$PATH"
+      eval "$(pyenv init -)"
+      eval "$(pyenv virtualenv-init -)"
+      ```
+   - Source out the **.bashrc** file.  
+`source ~/.bashrc`
+   - Restart your machine.
+
+2. Install **Python 3.6** using **pyenv**.
+   - view the list of available Python3.* versions.  
+`pyenv install --list | grep " 3\.[678]"`
+   - Install a target python version.
+      ```
+      pyenv install -v 3.6.0
+      pyenv rehash
+      ```
+   - Verify the installed Python versions from pyenv.  
+`pyenv versions`
+
+3. Install **BLAST**
    - Download NCBI BLAST+ (blastn)
 [[link]](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) (version 2.11.0+-1)  
 `wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.11.0+-x64-linux.tar.gz`
@@ -53,7 +83,7 @@ The following requirements and dependencies were used for this project. Other sy
 `source /etc/profile.d/blast.sh`
       - Verify the blast installation.  
 `blastn -version`
-2. Install **GMAP** [[link]](http://research-pub.gene.com/gmap/) ([BLAT](http://hgwdev.cse.ucsc.edu/~kent/exe/) is also an alternate option)
+4. Install **GMAP** [[link]](http://research-pub.gene.com/gmap/) ([BLAT](http://hgwdev.cse.ucsc.edu/~kent/exe/) is also an alternate option)
    - Download the GMAP tar archive.  
 `wget http://research-pub.gene.com/gmap/src/gmap-gsnap-2021-02-12.tar.gz`
    - Extract the archive.  
