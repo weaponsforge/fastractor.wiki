@@ -17,6 +17,7 @@ The following requirements and dependencies were used for this project. Other sy
 1. Virtual Box 6.14 (for Windows OS)
 2. Ubuntu 18.04.2
    - installed and configured on VirtualBox
+   - read on the [Ubuntu 18.0.4.2 on VirtualBox Installation Methods](https://github.com/weaponsforge/fastractor/wiki/Ubuntu-18.0.4.2-Set-up-on-VirtualBox) for more information.
 2. pyenv ([pyenv-installer](https://github.com/pyenv/pyenv-installer))
    - this tool will be used to install and manage various Python versions
    - Python 3.6 will be used for the rnaQUAST installation, but other Python versions will also be used for other projects
