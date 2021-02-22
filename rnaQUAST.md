@@ -58,7 +58,7 @@ The following requirements and dependencies were used for this project. Other sy
 2. Install **Python 3.6** using **pyenv**.
    - view the list of available Python3.* versions.  
 `pyenv install --list | grep " 3\.[678]"`
-   - Install a target python version.
+   - Install the target Python version 3.6.0.
       ```
       pyenv install -v 3.6.0
       pyenv rehash
