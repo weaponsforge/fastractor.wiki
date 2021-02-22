@@ -20,13 +20,13 @@ The following requirements and dependencies were used for this project. Other sy
    - installed using pyenv
    - version 3.6
    - pip
-- BLAST
+- [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
    - version 2.11.0+-1
    - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - BLAST section
-- GMAP
+- [GMAP](http://research-pub.gene.com/gmap/)
    - version gmap-gsnap-2021-02-12
    - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - GMAP section
-- rnaQUAST
+- [rnaQUAST](https://github.com/ablab/rnaquast)
    - release version [2.2.0](https://github.com/ablab/rnaquast/releases/tag/v2.2.0)
 
 ## Install the External Software Dependencies
