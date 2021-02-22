@@ -85,3 +85,11 @@ The following requirements and dependencies were used for this project. Other sy
    pip install biopython // biopython is required from gffutils below
    pip install gffutils
    ```
+5. Verify your installation.  
+`python rnaQUAST.py --test`
+6. To run rnaQUAST on your data use the following command:
+   ```
+   python rnaQUAST.py \
+   --transcripts /PATH/TO/transcripts1.fasta /PATH/TO/ANOTHER/transcripts2.fasta /PATH/TO/MULTIPLE/*.fasta [...] \
+   --reference /PATH/TO/reference_genome.fasta --gtf /PATH/TO/gene_coordinates.gtf
+   ```
