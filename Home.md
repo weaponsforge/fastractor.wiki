@@ -1,5 +1,9 @@
 Welcome to the fastractor wiki!
 
+## Ubuntu VM Setup
+
+1. [**Ubuntu 18.0.4.2 Set up on VirtualBox**](https://github.com/weaponsforge/fastractor/wiki/Ubuntu-18.0.4.2-Set-up-on-VirtualBox)
+
 ## Alternate Tools Installation and Usage
 
 1. **Dextractor**
