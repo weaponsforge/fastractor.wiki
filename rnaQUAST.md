@@ -5,6 +5,7 @@
 ## Content
 
 - [**Requirements**](#requirements)
+- [**Install the Python Dependencies**](#install-the-python-dependencies)
 - [**Install the External Software Dependencies**](#install-the-external-software-dependencies)
 - [**rnaQUAST Installation**](#rnaquast-installation)
 
@@ -32,7 +33,8 @@ The following requirements and dependencies were used for this project. Other sy
 - [rnaQUAST](https://github.com/ablab/rnaquast)
    - release version [2.2.0](https://github.com/ablab/rnaquast/releases/tag/v2.2.0)
 
-## Install the External Software Dependencies
+
+## Install the Python Dependencies
 
 1. Install **pyenv**.
    - Install pyenv's build dependencies.  
@@ -64,7 +66,10 @@ The following requirements and dependencies were used for this project. Other sy
    - Verify the installed Python versions from pyenv.  
 `pyenv versions`
 
-3. Install **BLAST**
+
+## Install the External Software Dependencies
+
+1. Install **BLAST**
    - Download NCBI BLAST+ (blastn)
 [[link]](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) (version 2.11.0+-1)  
 `wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.11.0+-x64-linux.tar.gz`
@@ -83,7 +88,7 @@ The following requirements and dependencies were used for this project. Other sy
 `source /etc/profile.d/blast.sh`
       - Verify the blast installation.  
 `blastn -version`
-4. Install **GMAP** [[link]](http://research-pub.gene.com/gmap/) ([BLAT](http://hgwdev.cse.ucsc.edu/~kent/exe/) is also an alternate option)
+2. Install **GMAP** [[link]](http://research-pub.gene.com/gmap/) ([BLAT](http://hgwdev.cse.ucsc.edu/~kent/exe/) is also an alternate option)
    - Download the GMAP tar archive.  
 `wget http://research-pub.gene.com/gmap/src/gmap-gsnap-2021-02-12.tar.gz`
    - Extract the archive.  
