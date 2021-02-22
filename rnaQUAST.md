@@ -13,7 +13,7 @@
 
 The following requirements and dependencies were used for this project. Other system and software configurations are open for testing.
 
-- pyenv
+- pyenv ([pyenv-installer](https://github.com/pyenv/pyenv-installer))
    - this tool will be used to install and manage various Python versions
    - Python 3.6 will be used for the rnaQUAST installation, but other Python versions will also be used for other projects
 - Python
