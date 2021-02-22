@@ -43,7 +43,7 @@ The following requirements and dependencies were used for this project. Other sy
       libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
       xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
       ```
-   - Follow the instructions resulting from #2 on how to add pyenv to the systemt path variable. For example, add the ff. to the `~/.bashrc` file and save:  
+   - Follow the instructions resulting from #2 on how to add pyenv to the systemt path variable. For example, add the ff. on top topmost lines of the `~/.bashrc` file and save (`nano ~/.bashrc`):  
       ```
       # Load pyenv automatically by adding
       # the following to ~/.bashrc:
