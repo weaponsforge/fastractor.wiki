@@ -6,6 +6,7 @@
 
 - [**Requirements**](#requirements)
 - [**Install the External Software Dependencies**](#install-the-external-software-dependencies)
+- [**rnaQUAST Installation**](#rnaquast-installation)
 
 
 ## Requirements
@@ -21,6 +22,8 @@ The following requirements and dependencies were used for this project. Other sy
 - GMAP
    - version gmap-gsnap-2021-02-12
    - see installation steps in the [External Software Dependencies](#install-the-external-software-dependencies) - GMAP section
+- rnaQUAST
+   - release version [2.2.0](https://github.com/ablab/rnaquast/releases/tag/v2.2.0)
 
 ## Install the External Software Dependencies
 
@@ -60,9 +63,9 @@ The following requirements and dependencies were used for this project. Other sy
 `gmap -version`
 
 
-### Install the Python Packages
+## rnaQUAST Installation
 
-1. Install **matplotlib** python package [[link]](https://matplotlib.org/stable/users/installing.html#linux-using-your-package-manager)
-```
-pip install matplotlib
-```
+1. Download the latest rnaQUAST release. Version 2.2.0 is the latest version as of this writing.
+`wget https://github.com/ablab/rnaquast/archive/v2.2.0.tar.gz`
+2. Extract the rnaquast from the archive.
+`tar -zxvf v2.2.0.tar.gz`
