@@ -64,7 +64,7 @@ to PATH in your /home/adminuser/.bashrc ? [yes|no] - *type yes*
 
 1. Set-up and activate a conda environment first for rnaQUAST. Follow the notes on [**Set Up a Conda Environment for rnaQUAST**](#set-up-a-conda-environment-for-rnaQUAST).  
 `source activate rna` (if the environment is not yet active)
-2. Install rnaquast inside the environment.
+2. Install rnaquast inside the environment.  
 `conda install -c bioconda rnaquast`
 3. Test rnaquast.  
 `rnaQUAST.py --test`
