@@ -1,6 +1,12 @@
 ## rnaquast notes
 
-> The following notes installs rnaQUAST on an Ubuntu 18.0.4.2 machine.
+> The following notes installs rnaQUAST on an Ubuntu 18.0.4.2 machine using **pyenv**.
+
+### WARNING!
+
+The following steps produces an erroneous rnaQUAST installation. There are errors reported on running the `rnaQUAST.py --test` command.
+
+It is highly recommended to install rnaQUAST using Anaconda on conda virtual environments. All dependencies (and their proper versions) are automatically installed, and `rnaQUAST.py --test` runs without errors. Read on this [[link]]() for more information on installing rnaQUAST using Anaconda.
 
 ## Content
 
