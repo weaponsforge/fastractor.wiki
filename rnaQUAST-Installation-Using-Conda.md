@@ -98,6 +98,8 @@ All we need to do per project is:
    conda install gnuplot
    ...
    ```
-5. Deactivate your environment when finished processing.
+5. Deactivate your environment when finished processing.  
 `source deactivate MY_ENVIRONMENT_NAME`
 6. Repeat from step #1 for other python projects.
+7. To view available conda environments:  
+`conda info --env`
