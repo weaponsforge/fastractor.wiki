@@ -4,7 +4,7 @@
 
 ### WARNING!
 
-The following steps produces an erroneous rnaQUAST installation. All dependencies doesn't look to installed when running the required python packages, nor the ones described in `requirements.txt`. There are errors reported on running the `rnaQUAST.py --test` command.
+The following steps produces an erroneous rnaQUAST installation. All dependencies doesn't look to installed after installing the required python packages using pip, nor the ones described in `requirements.txt`. There are errors reported on running the `rnaQUAST.py --test` command.
 
 It is highly recommended to install rnaQUAST using conda with virtual environments. All dependencies (and their proper versions) are automatically installed, and `rnaQUAST.py --test` runs without errors. Read on the tutorial [[**rnaQUAST Installation Using Conda**]](https://github.com/weaponsforge/fastractor/wiki/rnaQUAST-Installation-Using-Conda) for more information on installing rnaQUAST using conda.
 
