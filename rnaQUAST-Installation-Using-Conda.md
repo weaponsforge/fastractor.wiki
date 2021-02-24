@@ -14,6 +14,8 @@ Conda is a python version manager tool, like pyenv. This is the most recommended
 
 ### Prerequisites
 
+The following dependencies were used for this tutorial. Feel free to use your own software and versions.
+
 1. Virtual Box 6.14 (for Windows OS)
 2. CentOS Linux release 8.2.2004 (Core) - VM (guest OS) running on Virtual Box
    - Memory: 4 GB
