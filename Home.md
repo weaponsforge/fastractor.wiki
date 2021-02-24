@@ -12,4 +12,4 @@ Welcome to the fastractor wiki!
 2. [**Canu**](https://github.com/weaponsforge/fastractor/wiki/Canu)
 3. [**Minipolish**](https://github.com/weaponsforge/fastractor/wiki/Minipolish)
 4. [**Busco**](https://github.com/weaponsforge/fastractor/wiki/Busco)
-5. [**rnaQUAST**](https://github.com/weaponsforge/fastractor/wiki/rnaQUAST-Installation-Using-Conda)
+5. [**rnaQUAST**](https://github.com/weaponsforge/fastractor/wiki/rnaQUAST-Installation-Using-Conda) (Installation Using Conda)
