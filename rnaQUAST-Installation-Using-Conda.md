@@ -95,7 +95,7 @@ All we need to do per project is:
    ```
    pip install numpy
    pip install matlib
-   pip install gnuplot
+   conda install gnuplot
    ...
    ```
 5. Deactivate your environment when finished processing.
