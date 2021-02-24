@@ -78,7 +78,7 @@ to PATH in your /home/adminuser/.bashrc ? [yes|no] - *type yes*
 
 ## Use Conda to Manage Python Versions
 
-Use conda to install differing Python versions required by different projects. This way, there will be no Python versions or python packages conflicts across different projects. 
+Use conda to install differing Python versions required by different projectsl by creating conda environments. This way, there will be no Python versions or python packages conflicts across different projects. 
 
 All we need to do per project is:
 
