@@ -51,7 +51,7 @@ to PATH in your /home/adminuser/.bashrc ? [yes|no] - *type yes*
 
 1. View available Python versions.  
 `conda search "^python$"`
-2. Create a conda environment which we will name **"rna"** exclusive for rnaquast running on python 3.6.1. Or we can select the python version no.from the list on step #1.  
+2. Create a conda environment which we will name **"rna"** exclusive for rnaquast running on python 3.6.1. Or we can select the python version no. from the list on step #1.  
 `conda create --name rna python=3.6.1`
 3. Activate your environment.
    - `source activate rna` 
