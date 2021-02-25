@@ -1,6 +1,6 @@
 ## Description
 
-The following methods describe how to install [rnaQUAST](https://github.com/ablab/rnaquast) on a CentOS 8 machine using conda.
+> The following methods describe how to install [rnaQUAST](https://github.com/ablab/rnaquast) on a CentOS 8 machine using conda.
 
 Conda is a python version manager tool, like pyenv. This is the most recommended package manager to install rnaQUAST and all of its dependencies seamlessly. [Installing rnaQUAST from the Github release archive](https://github.com/weaponsforge/fastractor/wiki/rnaQUAST---Installation-from-the-Release-Archive) using pyenv on the `requirements.txt`, or the required python packages dependencies produces an incomplete install, which leads to errors on the test command `rnaQUAST.py --test`.
 
